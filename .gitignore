@@ -1,0 +1,15 @@
+# Compiled output
+bin/
+out/
+*.class
+
+# IDE configuration
+.idea/
+*.iml
+
+# Presentation
+*.pptx
+
+# OS files
+Thumbs.db
+.DS_Store
